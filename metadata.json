@@ -1,11 +1,11 @@
 {
-  "checked_at_utc": "2026-12-04T06:02:46.617607+00:00",
+  "checked_at_utc": "2026-12-06T14:30:19.142094+00:00",
   "scope": "OSA Tracker including NSFW; Blocked.org.uk OSA and public court pages; blocked-status entries from the historical ORG export. Not a complete current ISP-block database.",
-  "domain_count": 339635,
+  "domain_count": 339634,
   "source_counts": {
     "osatracker": 63,
     "blocked-osa": 66,
-    "blocked-court": 1192,
+    "blocked-court": 1191,
     "blocked-historical": 339115
   },
   "sources": {
